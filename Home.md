@@ -1,3 +1,3 @@
 # Middleware
 
-This middleware is an API used with our broker to connect different programs between them using sockets. In this wiki you will find all the useful information about the code and how to use it.
+Welcome to our middleware wiki. Or middleware aims to simplify the implementation of communication functionalities in client applications by abstracting all its layers and presenting a simple API to the developer to ease the development process of the client application.
